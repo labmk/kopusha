@@ -10,11 +10,11 @@ module github.com/labmk/kopusha
 // the --cert/--key path) and GO-2026-5026 (punycode labels, reached via
 // the self-update fetch).
 //
-// `toolchain go1.26.10` pins the build environment to the newest 1.26
+// `toolchain go1.26.12` pins the build environment to the newest 1.26
 // patch release; the `go` line stays the floor for downstream builds.
 go 1.26.6
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/Velocidex/ordereddict v0.0.0-20210502082334-cf5d9045c0d1

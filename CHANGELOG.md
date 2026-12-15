@@ -11,6 +11,20 @@ those are external and stable.
 
 ## [Unreleased]
 
+### Security
+
+- **Build toolchain Go 1.26.10 → 1.26.12.** Fixes stdlib advisories
+  govulncheck flags as reachable on 1.26.10: GO-2026-6859 (net/http
+  MaxBytesReader race), GO-2026-7049 (HTTPS proxy HTTP/2 connection
+  pooling), GO-2026-7051 (IDNA CPU use) and GO-2026-7052 (ReverseProxy
+  trailers); also GO-2026-7037 and GO-2026-7039 (mime/multipart,
+  imported but not reached). The `go` floor stays at 1.26.6.
+- **Frontend: `cross-spawn` pinned to ^7.1.2 via npm `overrides`.**
+  `@hey-api/shared` 0.5.0 (via `@hey-api/openapi-ts`) pins 7.0.6, which
+  is affected by GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and
+  GHSA-w3gc-668g-rf8f (command and argument injection, Windows only).
+  Dev dependency used by API code generation; not in the shipped bundle.
+
 ## [0.4.0] — 2026-10-29
 
 DuckDB 2.0 engine, with timestamps pinned to UTC and runtime extension
