@@ -4,8 +4,8 @@
 
 - **Go 1.26.6 or later** with CGO enabled. `go.mod` sets `go 1.26.6`
   as the minimum and pins `toolchain go1.26.12` for builds.
-- **Node 22.12 or later** with npm, for the Vite 8 UI build. CI uses
-  Node 24.
+- **Node 24 or later** with npm, for the Vite 8 UI build. CI uses
+  Node 24. Node 22 reaches end of life on 30 April 2027.
 - **A C compiler.** DuckDB is linked through CGO; there is no pure-Go
   build.
 

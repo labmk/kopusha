@@ -16,7 +16,7 @@ best effort.
 
 ## Setup
 
-You need Go 1.26.6 or later with CGO enabled, Node 22.12 or later with
+You need Go 1.26.6 or later with CGO enabled, Node 24 or later with
 npm, and a C compiler. DuckDB is a CGO dependency; there is no pure-Go
 build. Per-platform compiler notes are in [docs/BUILD.md](./docs/BUILD.md);
 if linking fails with missing symbols or a linker crash, look there

@@ -24,6 +24,31 @@ those are external and stable.
   is affected by GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and
   GHSA-w3gc-668g-rf8f (command and argument injection, Windows only).
   Dev dependency used by API code generation; not in the shipped bundle.
+- **Frontend: Vite 8.3.5 → 8.4.6.** Fixes GHSA-p4f5-76q4-ffq7 (remote
+  code execution via a network-exposed dev server, 8.3.0 – 8.3.6). Dev
+  server only; the shipped bundle is not affected.
+- **Frontend: `semver` pinned to ^7.8.6 via npm `overrides`.** Fixes
+  GHSA-rfgr-cjwv-66j6 (ReDoS in range parsing) in the copy pulled in by
+  `@hey-api/shared` 0.5.0. Dev dependency only.
+
+### Changed
+
+- **YAML library: `gopkg.in/yaml.v3` → `go.yaml.in/yaml/v3` v3.0.6.**
+  The old repository is archived upstream; `go.yaml.in/yaml/v3` is the
+  maintained successor with the same API. Used by the `parsers.d/` rule
+  loader.
+- **DuckDB 2.0 → 2.0.1** (`duckdb-go/v2` v2.20001.0, bindings and
+  `libduckdb/*` v0.20001.0). Same linked archive set; the bundled
+  third-party list is unchanged.
+- **EVTX parser refreshed.** `www.velocidex.com/golang/evtx` v0.2.0
+  (2021) → latest upstream commit (2026-12-22), and
+  `Velocidex/ordereddict` to its 2026-11-26 commit.
+- **Frontend dependencies bumped.** Radix dialog 1.3.6 and popover
+  1.4.1, TanStack Query 5.108.9, `@vitejs/plugin-react` 6.4.0,
+  Playwright 1.66.1, `@types/react` 19.3.4. SBOM and third-party notices
+  regenerated.
+- **Minimum Node for building is now 24**, up from 22.12. Node 22
+  reaches end of life on 30 April 2027; CI already used Node 24.
 
 ## [0.4.0] — 2026-10-29
 

@@ -3,7 +3,7 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-10-29T15:05:42Z",
+    "timestamp": "2026-12-24T09:59:27Z",
     "tools": {
       "components": [
         {
@@ -75,15 +75,48 @@
       ]
     },
     {
-      "bom-ref": "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20210502082334-cf5d9045c0d1?type=module",
+      "bom-ref": "pkg:golang/github.com/Velocidex/json@v0.0.0-20220224052537-92f3c0326e5a?type=module",
       "type": "library",
-      "name": "github.com/Velocidex/ordereddict",
-      "version": "v0.0.0-20210502082334-cf5d9045c0d1",
+      "name": "github.com/Velocidex/json",
+      "version": "v0.0.0-20220224052537-92f3c0326e5a",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "4acb204c6f38523721e438afc7b026aa36ca41a42bee5ac0450e754b574049c0"
+          "content": "01e5cf533854d328480ffbf9249108923684f390127be561e0abafd5148b2fee"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:golang/github.com/Velocidex/json@v0.0.0-20220224052537-92f3c0326e5a?goarch=amd64&goos=linux&type=module",
+      "externalReferences": [
+        {
+          "url": "https://github.com/Velocidex/json",
+          "type": "vcs"
+        }
+      ],
+      "properties": [
+        {
+          "name": "kopusha:origin",
+          "value": "go"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20261126150131-14d40b7b2eba?type=module",
+      "type": "library",
+      "name": "github.com/Velocidex/ordereddict",
+      "version": "v0.0.0-20261126150131-14d40b7b2eba",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "21e4e76deb4848a054c033089cc4942d8a2e451572be606e46b0e7a7aedf2963"
         }
       ],
       "licenses": [
@@ -93,7 +126,7 @@
           }
         }
       ],
-      "purl": "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20210502082334-cf5d9045c0d1?goarch=amd64&goos=linux&type=module",
+      "purl": "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20261126150131-14d40b7b2eba?goarch=amd64&goos=linux&type=module",
       "externalReferences": [
         {
           "url": "https://github.com/Velocidex/ordereddict",
@@ -145,15 +178,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:golang/github.com/duckdb/duckdb-go-bindings@v0.20000.0?type=module",
+      "bom-ref": "pkg:golang/github.com/duckdb/duckdb-go-bindings@v0.20001.0?type=module",
       "type": "library",
       "name": "github.com/duckdb/duckdb-go-bindings",
-      "version": "v0.20000.0",
+      "version": "v0.20001.0",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8c220f71b7ce0af19cbbac89c5e904b29af2fb932ec6ba4e4ab4564ea8a79f6d"
+          "content": "eadc8cc28367c6c45d2fa7be5ece52aee1c26d9899a3ae526c10e4693dbfd679"
         }
       ],
       "licenses": [
@@ -163,7 +196,7 @@
           }
         }
       ],
-      "purl": "pkg:golang/github.com/duckdb/duckdb-go-bindings@v0.20000.0?goarch=amd64&goos=linux&type=module",
+      "purl": "pkg:golang/github.com/duckdb/duckdb-go-bindings@v0.20001.0?goarch=amd64&goos=linux&type=module",
       "externalReferences": [
         {
           "url": "https://github.com/duckdb/duckdb-go-bindings",
@@ -178,15 +211,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:golang/github.com/duckdb/duckdb-go/v2@v2.20000.0?type=module",
+      "bom-ref": "pkg:golang/github.com/duckdb/duckdb-go/v2@v2.20001.0?type=module",
       "type": "library",
       "name": "github.com/duckdb/duckdb-go/v2",
-      "version": "v2.20000.0",
+      "version": "v2.20001.0",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f6247876e5a75065a38d2a548f9ea20cdaf1c549873ffc43e1837d87c2515524"
+          "content": "e981b3b40ba39a9e12fe44e9aef926ba5ccca244e79b67c75a819b2d225c5eff"
         }
       ],
       "licenses": [
@@ -196,7 +229,7 @@
           }
         }
       ],
-      "purl": "pkg:golang/github.com/duckdb/duckdb-go/v2@v2.20000.0?goarch=amd64&goos=linux&type=module",
+      "purl": "pkg:golang/github.com/duckdb/duckdb-go/v2@v2.20001.0?goarch=amd64&goos=linux&type=module",
       "externalReferences": [
         {
           "url": "https://github.com/duckdb/duckdb-go",
@@ -475,15 +508,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:golang/github.com/pkg/errors@v0.8.1?type=module",
+      "bom-ref": "pkg:golang/github.com/pkg/errors@v0.9.1?type=module",
       "type": "library",
       "name": "github.com/pkg/errors",
-      "version": "v0.8.1",
+      "version": "v0.9.1",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "894454ad11b13d434f772e7f1d14a6f988faa2427a52d2c834dd10f4ce3e8772"
+          "content": "14404bc75cd2db5e28c298f2eeab017a2c5b51192e850030acae54c0b193c2de"
         }
       ],
       "licenses": [
@@ -493,7 +526,7 @@
           }
         }
       ],
-      "purl": "pkg:golang/github.com/pkg/errors@v0.8.1?goarch=amd64&goos=linux&type=module",
+      "purl": "pkg:golang/github.com/pkg/errors@v0.9.1?goarch=amd64&goos=linux&type=module",
       "externalReferences": [
         {
           "url": "https://github.com/pkg/errors",
@@ -541,15 +574,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20000.0?type=module",
+      "bom-ref": "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20001.0?type=module",
       "type": "library",
       "name": "go.duckdb.org/libduckdb/linux-amd64",
-      "version": "v0.20000.0",
+      "version": "v0.20001.0",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "ed63d7e3904881a7a82e656e586c332dfb880bbf0912f7656483e71dbca18757"
+          "content": "26d9a6cf324daaed63fb463cd96cae9364d698dcb9b2c5e60b90cecbdf2ef81b"
         }
       ],
       "licenses": [
@@ -559,7 +592,61 @@
           }
         }
       ],
-      "purl": "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20000.0?goarch=amd64&goos=linux&type=module",
+      "purl": "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20001.0?goarch=amd64&goos=linux&type=module",
+      "properties": [
+        {
+          "name": "kopusha:origin",
+          "value": "go"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:golang/go.yaml.in/yaml/v3@v3.0.6?type=module",
+      "type": "library",
+      "name": "go.yaml.in/yaml/v3",
+      "version": "v3.0.6",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cdc0dfbe35c4a93426a639e25012dcf75c5824c07673840e171105fcb0847243"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:golang/go.yaml.in/yaml/v3@v3.0.6?goarch=amd64&goos=linux&type=module",
+      "properties": [
+        {
+          "name": "kopusha:origin",
+          "value": "go"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:golang/go.yaml.in/yaml/v4@v4.0.0?type=module",
+      "type": "library",
+      "name": "go.yaml.in/yaml/v4",
+      "version": "v4.0.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fcb1b5a4d3bce19e25eb4de3ff1327ebd09c4b939884c43f7fb9762e84141aec"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:golang/go.yaml.in/yaml/v4@v4.0.0?goarch=amd64&goos=linux&type=module",
       "properties": [
         {
           "name": "kopusha:origin",
@@ -694,48 +781,15 @@
       ]
     },
     {
-      "bom-ref": "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module",
-      "type": "library",
-      "name": "gopkg.in/yaml.v3",
-      "version": "v3.0.1",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "7f1566fc6cc0cc45aa2c7baf72d23dd4a4bd8613669963a85aed174d8252ec20"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "purl": "pkg:golang/gopkg.in/yaml.v3@v3.0.1?goarch=amd64&goos=linux&type=module",
-      "externalReferences": [
-        {
-          "url": "https://github.com/go-yaml/yaml",
-          "type": "vcs"
-        }
-      ],
-      "properties": [
-        {
-          "name": "kopusha:origin",
-          "value": "go"
-        }
-      ]
-    },
-    {
-      "bom-ref": "pkg:golang/www.velocidex.com/golang/evtx@v0.2.0?type=module",
+      "bom-ref": "pkg:golang/www.velocidex.com/golang/evtx@v0.2.1-0.20261222052740-72e6c1a4b7fc?type=module",
       "type": "library",
       "name": "www.velocidex.com/golang/evtx",
-      "version": "v0.2.0",
+      "version": "v0.2.1-0.20261222052740-72e6c1a4b7fc",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c897389867a19fa400d07e450b654131f6e39b5bbea70ad5ec52b513975433f3"
+          "content": "2d78a679537bec3a097fc2334cb7f7b19c024b14cb2132a52a2350b743ca5730"
         }
       ],
       "licenses": [
@@ -745,7 +799,7 @@
           }
         }
       ],
-      "purl": "pkg:golang/www.velocidex.com/golang/evtx@v0.2.0?goarch=amd64&goos=linux&type=module",
+      "purl": "pkg:golang/www.velocidex.com/golang/evtx@v0.2.1-0.20261222052740-72e6c1a4b7fc?goarch=amd64&goos=linux&type=module",
       "properties": [
         {
           "name": "kopusha:origin",
@@ -757,8 +811,8 @@
       "type": "library",
       "name": "react-dialog",
       "group": "@radix-ui",
-      "version": "1.3.1",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-dialog@1.3.1",
+      "version": "1.3.6",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-dialog@1.3.6",
       "licenses": [
         {
           "license": {
@@ -767,7 +821,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-dialog@1.3.1",
+      "purl": "pkg:npm/%40radix-ui/react-dialog@1.3.6",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/dialog",
@@ -785,7 +839,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-dialog/-/react-dialog-1.3.1.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-dialog/-/react-dialog-1.3.6.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -805,8 +859,8 @@
       "type": "library",
       "name": "react-popover",
       "group": "@radix-ui",
-      "version": "1.3.1",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-popover@1.3.1",
+      "version": "1.4.1",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-popover@1.4.1",
       "licenses": [
         {
           "license": {
@@ -815,7 +869,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-popover@1.3.1",
+      "purl": "pkg:npm/%40radix-ui/react-popover@1.4.1",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/popover",
@@ -833,7 +887,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-popover/-/react-popover-1.3.1.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-popover/-/react-popover-1.4.1.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -853,8 +907,8 @@
       "type": "library",
       "name": "react-query",
       "group": "@tanstack",
-      "version": "5.105.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@tanstack/react-query@5.105.0",
+      "version": "5.108.9",
+      "bom-ref": "kopusha-frontend@0.4.0|@tanstack/react-query@5.108.9",
       "author": "tannerlinsley",
       "description": "Hooks for managing, caching and syncing asynchronous and remote data in React",
       "licenses": [
@@ -865,7 +919,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40tanstack/react-query@5.105.0",
+      "purl": "pkg:npm/%40tanstack/react-query@5.108.9",
       "externalReferences": [
         {
           "url": "git+https://github.com/TanStack/query.git#packages/react-query",
@@ -883,7 +937,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@tanstack/react-query/-/react-query-5.105.0.tgz",
+          "url": "https://registry.npmjs.org/@tanstack/react-query/-/react-query-5.108.9.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1001,58 +1055,10 @@
     },
     {
       "type": "library",
-      "name": "primitive",
-      "group": "@radix-ui",
-      "version": "1.2.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/primitive@1.2.0",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40radix-ui/primitive@1.2.0",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/radix-ui/primitives.git#packages/core/primitive",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://radix-ui.com/primitives",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/radix-ui/primitives/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/@radix-ui/primitive/-/primitive-1.2.0.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@radix-ui/primitive"
-        },
-        {
-          "name": "kopusha:origin",
-          "value": "npm"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "react-compose-refs",
       "group": "@radix-ui",
-      "version": "1.1.5",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.5",
+      "version": "1.1.7",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.7",
       "licenses": [
         {
           "license": {
@@ -1061,7 +1067,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-compose-refs@1.1.5",
+      "purl": "pkg:npm/%40radix-ui/react-compose-refs@1.1.7",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/compose-refs",
@@ -1079,7 +1085,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.5.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-compose-refs/-/react-compose-refs-1.1.7.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1099,8 +1105,8 @@
       "type": "library",
       "name": "react-context",
       "group": "@radix-ui",
-      "version": "1.3.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.0",
+      "version": "1.3.2",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.2",
       "licenses": [
         {
           "license": {
@@ -1109,7 +1115,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-context@1.3.0",
+      "purl": "pkg:npm/%40radix-ui/react-context@1.3.2",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/context",
@@ -1127,7 +1133,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.3.0.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.3.2.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1147,8 +1153,8 @@
       "type": "library",
       "name": "react-dismissable-layer",
       "group": "@radix-ui",
-      "version": "1.2.1",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-dismissable-layer@1.2.1",
+      "version": "1.2.5",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-dismissable-layer@1.2.5",
       "licenses": [
         {
           "license": {
@@ -1157,7 +1163,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-dismissable-layer@1.2.1",
+      "purl": "pkg:npm/%40radix-ui/react-dismissable-layer@1.2.5",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/dismissable-layer",
@@ -1175,7 +1181,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-dismissable-layer/-/react-dismissable-layer-1.2.1.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-dismissable-layer/-/react-dismissable-layer-1.2.5.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1195,8 +1201,8 @@
       "type": "library",
       "name": "react-focus-guards",
       "group": "@radix-ui",
-      "version": "1.2.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-focus-guards@1.2.0",
+      "version": "1.2.2",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-focus-guards@1.2.2",
       "licenses": [
         {
           "license": {
@@ -1205,7 +1211,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-focus-guards@1.2.0",
+      "purl": "pkg:npm/%40radix-ui/react-focus-guards@1.2.2",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/focus-guards",
@@ -1223,7 +1229,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-focus-guards/-/react-focus-guards-1.2.0.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-focus-guards/-/react-focus-guards-1.2.2.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1243,8 +1249,8 @@
       "type": "library",
       "name": "react-focus-scope",
       "group": "@radix-ui",
-      "version": "1.3.1",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-focus-scope@1.3.1",
+      "version": "1.3.5",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-focus-scope@1.3.5",
       "licenses": [
         {
           "license": {
@@ -1253,7 +1259,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-focus-scope@1.3.1",
+      "purl": "pkg:npm/%40radix-ui/react-focus-scope@1.3.5",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/focus-scope",
@@ -1271,7 +1277,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-focus-scope/-/react-focus-scope-1.3.1.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-focus-scope/-/react-focus-scope-1.3.5.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1291,8 +1297,8 @@
       "type": "library",
       "name": "react-id",
       "group": "@radix-ui",
-      "version": "1.1.4",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-id@1.1.4",
+      "version": "1.1.7",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-id@1.1.7",
       "licenses": [
         {
           "license": {
@@ -1301,7 +1307,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-id@1.1.4",
+      "purl": "pkg:npm/%40radix-ui/react-id@1.1.7",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/id",
@@ -1319,7 +1325,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.4.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.7.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1339,8 +1345,8 @@
       "type": "library",
       "name": "react-portal",
       "group": "@radix-ui",
-      "version": "1.2.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-portal@1.2.0",
+      "version": "1.3.1",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-portal@1.3.1",
       "licenses": [
         {
           "license": {
@@ -1349,7 +1355,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-portal@1.2.0",
+      "purl": "pkg:npm/%40radix-ui/react-portal@1.3.1",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/portal",
@@ -1367,7 +1373,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.2.0.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.3.1.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1387,8 +1393,8 @@
       "type": "library",
       "name": "react-presence",
       "group": "@radix-ui",
-      "version": "1.1.11",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-presence@1.1.11",
+      "version": "1.1.15",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-presence@1.1.15",
       "licenses": [
         {
           "license": {
@@ -1397,7 +1403,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-presence@1.1.11",
+      "purl": "pkg:npm/%40radix-ui/react-presence@1.1.15",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/presence",
@@ -1415,7 +1421,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.11.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.15.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1435,8 +1441,8 @@
       "type": "library",
       "name": "react-primitive",
       "group": "@radix-ui",
-      "version": "2.2.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.0",
+      "version": "2.2.4",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.4",
       "licenses": [
         {
           "license": {
@@ -1445,7 +1451,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-primitive@2.2.0",
+      "purl": "pkg:npm/%40radix-ui/react-primitive@2.2.4",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/primitive",
@@ -1463,7 +1469,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.2.0.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.2.4.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1483,8 +1489,8 @@
       "type": "library",
       "name": "react-slot",
       "group": "@radix-ui",
-      "version": "1.5.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.0",
+      "version": "1.5.4",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.4",
       "licenses": [
         {
           "license": {
@@ -1493,7 +1499,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-slot@1.5.0",
+      "purl": "pkg:npm/%40radix-ui/react-slot@1.5.4",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/slot",
@@ -1511,7 +1517,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.5.0.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.5.4.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1531,8 +1537,8 @@
       "type": "library",
       "name": "react-use-controllable-state",
       "group": "@radix-ui",
-      "version": "1.3.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-controllable-state@1.3.0",
+      "version": "1.3.4",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-controllable-state@1.3.4",
       "licenses": [
         {
           "license": {
@@ -1541,7 +1547,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-use-controllable-state@1.3.0",
+      "purl": "pkg:npm/%40radix-ui/react-use-controllable-state@1.3.4",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/use-controllable-state",
@@ -1559,7 +1565,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-use-controllable-state/-/react-use-controllable-state-1.3.0.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-use-controllable-state/-/react-use-controllable-state-1.3.4.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1579,8 +1585,8 @@
       "type": "library",
       "name": "react-use-layout-effect",
       "group": "@radix-ui",
-      "version": "1.1.4",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
+      "version": "1.1.6",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
       "licenses": [
         {
           "license": {
@@ -1589,7 +1595,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-use-layout-effect@1.1.4",
+      "purl": "pkg:npm/%40radix-ui/react-use-layout-effect@1.1.6",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/use-layout-effect",
@@ -1607,7 +1613,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-use-layout-effect/-/react-use-layout-effect-1.1.4.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-use-layout-effect/-/react-use-layout-effect-1.1.6.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1625,10 +1631,58 @@
     },
     {
       "type": "library",
+      "name": "utils",
+      "group": "@radix-ui",
+      "version": "0.0.6",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/utils@0.0.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40radix-ui/utils@0.0.6",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/radix-ui/primitives.git#packages/core/utils",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://radix-ui.com/primitives",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/radix-ui/primitives/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/@radix-ui/utils/-/utils-0.0.6.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@radix-ui/utils"
+        },
+        {
+          "name": "kopusha:origin",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "react",
       "group": "@types",
-      "version": "19.3.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@types/react@19.3.0",
+      "version": "19.3.4",
+      "bom-ref": "kopusha-frontend@0.4.0|@types/react@19.3.4",
       "description": "TypeScript definitions for react",
       "licenses": [
         {
@@ -1638,7 +1692,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40types/react@19.3.0",
+      "purl": "pkg:npm/%40types/react@19.3.4",
       "externalReferences": [
         {
           "url": "git+https://github.com/DefinitelyTyped/DefinitelyTyped.git#types/react",
@@ -1656,7 +1710,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@types/react/-/react-19.3.0.tgz",
+          "url": "https://registry.npmjs.org/@types/react/-/react-19.3.4.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1665,59 +1719,6 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/@types/react"
-        },
-        {
-          "name": "kopusha:origin",
-          "value": "npm"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "aria-hidden",
-      "version": "1.2.6",
-      "bom-ref": "kopusha-frontend@0.4.0|aria-hidden@1.2.6",
-      "author": "Anton Korzunov",
-      "description": "Cast aria-hidden to everything, except...",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/aria-hidden@1.2.6",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/theKashey/aria-hidden.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/theKashey/aria-hidden#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/theKashey/aria-hidden/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/aria-hidden/-/aria-hidden-1.2.6.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:constraint:engine:node",
-          "value": ">=10"
-        },
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/aria-hidden"
         },
         {
           "name": "kopusha:origin",
@@ -1782,8 +1783,8 @@
       "type": "library",
       "name": "react-popper",
       "group": "@radix-ui",
-      "version": "1.4.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-popper@1.4.0",
+      "version": "1.5.1",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-popper@1.5.1",
       "licenses": [
         {
           "license": {
@@ -1792,7 +1793,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-popper@1.4.0",
+      "purl": "pkg:npm/%40radix-ui/react-popper@1.5.1",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/popper",
@@ -1810,7 +1811,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.4.0.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.5.1.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1830,8 +1831,8 @@
       "type": "library",
       "name": "query-core",
       "group": "@tanstack",
-      "version": "5.105.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@tanstack/query-core@5.105.0",
+      "version": "5.108.9",
+      "bom-ref": "kopusha-frontend@0.4.0|@tanstack/query-core@5.108.9",
       "author": "tannerlinsley",
       "description": "The framework agnostic core that powers TanStack Query",
       "licenses": [
@@ -1842,7 +1843,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40tanstack/query-core@5.105.0",
+      "purl": "pkg:npm/%40tanstack/query-core@5.108.9",
       "externalReferences": [
         {
           "url": "git+https://github.com/TanStack/query.git#packages/query-core",
@@ -1860,7 +1861,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@tanstack/query-core/-/query-core-5.105.0.tgz",
+          "url": "https://registry.npmjs.org/@tanstack/query-core/-/query-core-5.108.9.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1928,8 +1929,8 @@
       "type": "library",
       "name": "react-use-callback-ref",
       "group": "@radix-ui",
-      "version": "1.1.5",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.5",
+      "version": "1.1.7",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.7",
       "licenses": [
         {
           "license": {
@@ -1938,7 +1939,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-use-callback-ref@1.1.5",
+      "purl": "pkg:npm/%40radix-ui/react-use-callback-ref@1.1.7",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/use-callback-ref",
@@ -1956,7 +1957,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-use-callback-ref/-/react-use-callback-ref-1.1.5.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-use-callback-ref/-/react-use-callback-ref-1.1.7.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -1976,8 +1977,8 @@
       "type": "library",
       "name": "react-use-effect-event",
       "group": "@radix-ui",
-      "version": "0.0.5",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-effect-event@0.0.5",
+      "version": "0.0.7",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-effect-event@0.0.7",
       "licenses": [
         {
           "license": {
@@ -1986,7 +1987,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-use-effect-event@0.0.5",
+      "purl": "pkg:npm/%40radix-ui/react-use-effect-event@0.0.7",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/use-effect-event",
@@ -2004,7 +2005,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-use-effect-event/-/react-use-effect-event-0.0.5.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-use-effect-event/-/react-use-effect-event-0.0.7.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -2062,55 +2063,6 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/csstype"
-        },
-        {
-          "name": "kopusha:origin",
-          "value": "npm"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "tslib",
-      "version": "2.8.1",
-      "bom-ref": "kopusha-frontend@0.4.0|tslib@2.8.1",
-      "author": "Microsoft Corp.",
-      "description": "Runtime library for TypeScript helper functions",
-      "licenses": [
-        {
-          "license": {
-            "id": "0BSD",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/tslib@2.8.1",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/Microsoft/tslib.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://www.typescriptlang.org/",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/Microsoft/TypeScript/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/tslib"
         },
         {
           "name": "kopusha:origin",
@@ -2217,6 +2169,55 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/react-style-singleton"
+        },
+        {
+          "name": "kopusha:origin",
+          "value": "npm"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tslib",
+      "version": "2.8.1",
+      "bom-ref": "kopusha-frontend@0.4.0|tslib@2.8.1",
+      "author": "Microsoft Corp.",
+      "description": "Runtime library for TypeScript helper functions",
+      "licenses": [
+        {
+          "license": {
+            "id": "0BSD",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/tslib@2.8.1",
+      "externalReferences": [
+        {
+          "url": "git+https://github.com/Microsoft/tslib.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://www.typescriptlang.org/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        },
+        {
+          "url": "https://github.com/Microsoft/TypeScript/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz",
+          "type": "distribution",
+          "comment": "as detected from npm-ls property \"resolved\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/tslib"
         },
         {
           "name": "kopusha:origin",
@@ -2334,8 +2335,8 @@
       "type": "library",
       "name": "react-dom",
       "group": "@floating-ui",
-      "version": "2.1.9",
-      "bom-ref": "kopusha-frontend@0.4.0|@floating-ui/react-dom@2.1.9",
+      "version": "2.1.10",
+      "bom-ref": "kopusha-frontend@0.4.0|@floating-ui/react-dom@2.1.10",
       "author": "atomiks",
       "description": "Floating UI for React DOM",
       "licenses": [
@@ -2346,7 +2347,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40floating-ui/react-dom@2.1.9",
+      "purl": "pkg:npm/%40floating-ui/react-dom@2.1.10",
       "externalReferences": [
         {
           "url": "git+https://github.com/floating-ui/floating-ui.git#packages/react-dom",
@@ -2364,7 +2365,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.9.tgz",
+          "url": "https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.10.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -2384,8 +2385,8 @@
       "type": "library",
       "name": "react-arrow",
       "group": "@radix-ui",
-      "version": "1.1.17",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-arrow@1.1.17",
+      "version": "1.1.21",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-arrow@1.1.21",
       "licenses": [
         {
           "license": {
@@ -2394,7 +2395,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-arrow@1.1.17",
+      "purl": "pkg:npm/%40radix-ui/react-arrow@1.1.21",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/arrow",
@@ -2412,7 +2413,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-arrow/-/react-arrow-1.1.17.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-arrow/-/react-arrow-1.1.21.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -2430,58 +2431,10 @@
     },
     {
       "type": "library",
-      "name": "react-use-rect",
-      "group": "@radix-ui",
-      "version": "1.1.4",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-rect@1.1.4",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40radix-ui/react-use-rect@1.1.4",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/radix-ui/primitives.git#packages/react/use-rect",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://radix-ui.com/primitives",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/radix-ui/primitives/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/@radix-ui/react-use-rect/-/react-use-rect-1.1.4.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@radix-ui/react-use-rect"
-        },
-        {
-          "name": "kopusha:origin",
-          "value": "npm"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "react-use-size",
       "group": "@radix-ui",
-      "version": "1.1.5",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-size@1.1.5",
+      "version": "1.1.8",
+      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-size@1.1.8",
       "licenses": [
         {
           "license": {
@@ -2490,7 +2443,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40radix-ui/react-use-size@1.1.5",
+      "purl": "pkg:npm/%40radix-ui/react-use-size@1.1.8",
       "externalReferences": [
         {
           "url": "git+https://github.com/radix-ui/primitives.git#packages/react/use-size",
@@ -2508,7 +2461,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.5.tgz",
+          "url": "https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.8.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -2517,54 +2470,6 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/@radix-ui/react-use-size"
-        },
-        {
-          "name": "kopusha:origin",
-          "value": "npm"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "rect",
-      "group": "@radix-ui",
-      "version": "1.1.3",
-      "bom-ref": "kopusha-frontend@0.4.0|@radix-ui/rect@1.1.3",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40radix-ui/rect@1.1.3",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/radix-ui/primitives.git#packages/core/rect",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://radix-ui.com/primitives",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/radix-ui/primitives/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/@radix-ui/rect/-/rect-1.1.3.tgz",
-          "type": "distribution",
-          "comment": "as detected from npm-ls property \"resolved\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@radix-ui/rect"
         },
         {
           "name": "kopusha:origin",
@@ -2678,8 +2583,8 @@
       "type": "library",
       "name": "dom",
       "group": "@floating-ui",
-      "version": "1.8.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@floating-ui/dom@1.8.0",
+      "version": "1.8.1",
+      "bom-ref": "kopusha-frontend@0.4.0|@floating-ui/dom@1.8.1",
       "author": "atomiks",
       "description": "Floating UI for the web",
       "licenses": [
@@ -2690,7 +2595,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40floating-ui/dom@1.8.0",
+      "purl": "pkg:npm/%40floating-ui/dom@1.8.1",
       "externalReferences": [
         {
           "url": "git+https://github.com/floating-ui/floating-ui.git#packages/dom",
@@ -2708,7 +2613,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.8.0.tgz",
+          "url": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.8.1.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -2728,8 +2633,8 @@
       "type": "library",
       "name": "core",
       "group": "@floating-ui",
-      "version": "1.8.0",
-      "bom-ref": "kopusha-frontend@0.4.0|@floating-ui/core@1.8.0",
+      "version": "1.8.1",
+      "bom-ref": "kopusha-frontend@0.4.0|@floating-ui/core@1.8.1",
       "author": "atomiks",
       "description": "Positioning library for floating elements: tooltips, popovers, dropdowns, and more",
       "licenses": [
@@ -2740,7 +2645,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40floating-ui/core@1.8.0",
+      "purl": "pkg:npm/%40floating-ui/core@1.8.1",
       "externalReferences": [
         {
           "url": "git+https://github.com/floating-ui/floating-ui.git#packages/core",
@@ -2758,7 +2663,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@floating-ui/core/-/core-1.8.0.tgz",
+          "url": "https://registry.npmjs.org/@floating-ui/core/-/core-1.8.1.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -2778,8 +2683,8 @@
       "type": "library",
       "name": "utils",
       "group": "@floating-ui",
-      "version": "0.2.12",
-      "bom-ref": "kopusha-frontend@0.4.0|@floating-ui/utils@0.2.12",
+      "version": "0.2.13",
+      "bom-ref": "kopusha-frontend@0.4.0|@floating-ui/utils@0.2.13",
       "author": "atomiks",
       "description": "Utilities for Floating UI",
       "licenses": [
@@ -2790,7 +2695,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40floating-ui/utils@0.2.12",
+      "purl": "pkg:npm/%40floating-ui/utils@0.2.13",
       "externalReferences": [
         {
           "url": "git+https://github.com/floating-ui/floating-ui.git#packages/utils",
@@ -2808,7 +2713,7 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.12.tgz",
+          "url": "https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.13.tgz",
           "type": "distribution",
           "comment": "as detected from npm-ls property \"resolved\""
         }
@@ -3287,47 +3192,53 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:golang/github.com/labmk/kopusha@v0.3.13-0.20261002192602-2642fe085600?type=module",
+      "ref": "pkg:golang/github.com/labmk/kopusha@v0.4.1-0.20261029151348-d094d05d11d9?type=module",
       "dependsOn": [
-        "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20210502082334-cf5d9045c0d1?type=module",
-        "pkg:golang/github.com/duckdb/duckdb-go/v2@v2.20000.0?type=module",
+        "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20261126150131-14d40b7b2eba?type=module",
+        "pkg:golang/github.com/duckdb/duckdb-go/v2@v2.20001.0?type=module",
         "pkg:golang/github.com/swaggo/swag@v1.16.6?type=module",
-        "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module",
-        "pkg:golang/www.velocidex.com/golang/evtx@v0.2.0?type=module"
+        "pkg:golang/go.yaml.in/yaml/v3@v3.0.6?type=module",
+        "pkg:golang/www.velocidex.com/golang/evtx@v0.2.1-0.20261222052740-72e6c1a4b7fc?type=module"
       ]
     },
     {
       "ref": "pkg:golang/github.com/KyleBanks/depth@v1.2.1?type=module"
     },
     {
-      "ref": "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20210502082334-cf5d9045c0d1?type=module"
+      "ref": "pkg:golang/github.com/Velocidex/json@v0.0.0-20220224052537-92f3c0326e5a?type=module"
+    },
+    {
+      "ref": "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20261126150131-14d40b7b2eba?type=module",
+      "dependsOn": [
+        "pkg:golang/github.com/Velocidex/json@v0.0.0-20220224052537-92f3c0326e5a?type=module",
+        "pkg:golang/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc?type=module",
+        "pkg:golang/go.yaml.in/yaml/v4@v4.0.0?type=module"
+      ]
     },
     {
       "ref": "pkg:golang/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc?type=module"
     },
     {
-      "ref": "pkg:golang/github.com/duckdb/duckdb-go-bindings@v0.20000.0?type=module",
+      "ref": "pkg:golang/github.com/duckdb/duckdb-go-bindings@v0.20001.0?type=module",
       "dependsOn": [
-        "pkg:golang/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc?type=module",
-        "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20000.0?type=module",
+        "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20001.0?type=module",
+        "pkg:golang/go.yaml.in/yaml/v3@v3.0.6?type=module",
         "pkg:golang/golang.org/x/mod@v0.42.0?type=module",
         "pkg:golang/golang.org/x/sync@v0.24.0?type=module",
-        "pkg:golang/golang.org/x/tools@v0.52.0?type=module",
-        "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
+        "pkg:golang/golang.org/x/tools@v0.52.0?type=module"
       ]
     },
     {
-      "ref": "pkg:golang/github.com/duckdb/duckdb-go/v2@v2.20000.0?type=module",
+      "ref": "pkg:golang/github.com/duckdb/duckdb-go/v2@v2.20001.0?type=module",
       "dependsOn": [
-        "pkg:golang/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc?type=module",
-        "pkg:golang/github.com/duckdb/duckdb-go-bindings@v0.20000.0?type=module",
+        "pkg:golang/github.com/duckdb/duckdb-go-bindings@v0.20001.0?type=module",
         "pkg:golang/github.com/go-viper/mapstructure/v2@v2.5.0?type=module",
         "pkg:golang/github.com/google/uuid@v1.6.0?type=module",
-        "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20000.0?type=module",
+        "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20001.0?type=module",
+        "pkg:golang/go.yaml.in/yaml/v3@v3.0.6?type=module",
         "pkg:golang/golang.org/x/mod@v0.42.0?type=module",
         "pkg:golang/golang.org/x/sync@v0.24.0?type=module",
-        "pkg:golang/golang.org/x/tools@v0.52.0?type=module",
-        "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
+        "pkg:golang/golang.org/x/tools@v0.52.0?type=module"
       ]
     },
     {
@@ -3357,8 +3268,7 @@
       "dependsOn": [
         "pkg:golang/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc?type=module",
         "pkg:golang/github.com/mailru/easyjson@v0.7.6?type=module",
-        "pkg:golang/gopkg.in/yaml.v2@v2.4.0?type=module",
-        "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
+        "pkg:golang/gopkg.in/yaml.v2@v2.4.0?type=module"
       ]
     },
     {
@@ -3377,7 +3287,7 @@
       ]
     },
     {
-      "ref": "pkg:golang/github.com/pkg/errors@v0.8.1?type=module"
+      "ref": "pkg:golang/github.com/pkg/errors@v0.9.1?type=module"
     },
     {
       "ref": "pkg:golang/github.com/swaggo/swag@v1.16.6?type=module",
@@ -3392,12 +3302,17 @@
         "pkg:golang/github.com/mailru/easyjson@v0.7.6?type=module",
         "pkg:golang/golang.org/x/mod@v0.42.0?type=module",
         "pkg:golang/golang.org/x/tools@v0.52.0?type=module",
-        "pkg:golang/gopkg.in/yaml.v2@v2.4.0?type=module",
-        "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
+        "pkg:golang/gopkg.in/yaml.v2@v2.4.0?type=module"
       ]
     },
     {
-      "ref": "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20000.0?type=module"
+      "ref": "pkg:golang/go.duckdb.org/libduckdb/linux-amd64@v0.20001.0?type=module"
+    },
+    {
+      "ref": "pkg:golang/go.yaml.in/yaml/v3@v3.0.6?type=module"
+    },
+    {
+      "ref": "pkg:golang/go.yaml.in/yaml/v4@v4.0.0?type=module"
     },
     {
       "ref": "pkg:golang/golang.org/x/mod@v0.42.0?type=module",
@@ -3419,79 +3334,74 @@
       "ref": "pkg:golang/gopkg.in/yaml.v2@v2.4.0?type=module"
     },
     {
-      "ref": "pkg:golang/gopkg.in/yaml.v3@v3.0.1?type=module"
-    },
-    {
-      "ref": "pkg:golang/www.velocidex.com/golang/evtx@v0.2.0?type=module",
+      "ref": "pkg:golang/www.velocidex.com/golang/evtx@v0.2.1-0.20261222052740-72e6c1a4b7fc?type=module",
       "dependsOn": [
-        "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20210502082334-cf5d9045c0d1?type=module",
+        "pkg:golang/github.com/Velocidex/json@v0.0.0-20220224052537-92f3c0326e5a?type=module",
+        "pkg:golang/github.com/Velocidex/ordereddict@v0.0.0-20261126150131-14d40b7b2eba?type=module",
         "pkg:golang/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc?type=module",
-        "pkg:golang/github.com/pkg/errors@v0.8.1?type=module",
-        "pkg:golang/gopkg.in/yaml.v2@v2.4.0?type=module"
+        "pkg:golang/github.com/pkg/errors@v0.9.1?type=module"
       ]
     },
     {
       "ref": "kopusha-frontend@0.4.0",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-dialog@1.3.1",
-        "kopusha-frontend@0.4.0|@radix-ui/react-popover@1.3.1",
-        "kopusha-frontend@0.4.0|@tanstack/react-query@5.105.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-dialog@1.3.6",
+        "kopusha-frontend@0.4.0|@radix-ui/react-popover@1.4.1",
+        "kopusha-frontend@0.4.0|@tanstack/react-query@5.108.9",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-dialog@1.3.1",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-dialog@1.3.6",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/primitive@1.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.5",
-        "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-dismissable-layer@1.2.1",
-        "kopusha-frontend@0.4.0|@radix-ui/react-focus-guards@1.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-focus-scope@1.3.1",
-        "kopusha-frontend@0.4.0|@radix-ui/react-id@1.1.4",
-        "kopusha-frontend@0.4.0|@radix-ui/react-portal@1.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-presence@1.1.11",
-        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-controllable-state@1.3.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
-        "kopusha-frontend@0.4.0|aria-hidden@1.2.6",
-        "kopusha-frontend@0.4.0|react-dom@19.3.1",
-        "kopusha-frontend@0.4.0|react-remove-scroll@2.7.2",
-        "kopusha-frontend@0.4.0|react@19.3.1"
-      ]
-    },
-    {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-popover@1.3.1",
-      "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/primitive@1.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.5",
-        "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-dismissable-layer@1.2.1",
-        "kopusha-frontend@0.4.0|@radix-ui/react-focus-guards@1.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-focus-scope@1.3.1",
-        "kopusha-frontend@0.4.0|@radix-ui/react-id@1.1.4",
-        "kopusha-frontend@0.4.0|@radix-ui/react-popper@1.4.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-portal@1.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-presence@1.1.11",
-        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-controllable-state@1.3.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
-        "kopusha-frontend@0.4.0|aria-hidden@1.2.6",
+        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.2",
+        "kopusha-frontend@0.4.0|@radix-ui/react-dismissable-layer@1.2.5",
+        "kopusha-frontend@0.4.0|@radix-ui/react-focus-guards@1.2.2",
+        "kopusha-frontend@0.4.0|@radix-ui/react-focus-scope@1.3.5",
+        "kopusha-frontend@0.4.0|@radix-ui/react-id@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-portal@1.3.1",
+        "kopusha-frontend@0.4.0|@radix-ui/react-presence@1.1.15",
+        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-controllable-state@1.3.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@radix-ui/utils@0.0.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react-remove-scroll@2.7.2",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@tanstack/react-query@5.105.0",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-popover@1.4.1",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@tanstack/query-core@5.105.0",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.2",
+        "kopusha-frontend@0.4.0|@radix-ui/react-dismissable-layer@1.2.5",
+        "kopusha-frontend@0.4.0|@radix-ui/react-focus-guards@1.2.2",
+        "kopusha-frontend@0.4.0|@radix-ui/react-focus-scope@1.3.5",
+        "kopusha-frontend@0.4.0|@radix-ui/react-id@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-popper@1.5.1",
+        "kopusha-frontend@0.4.0|@radix-ui/react-portal@1.3.1",
+        "kopusha-frontend@0.4.0|@radix-ui/react-presence@1.1.15",
+        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-controllable-state@1.3.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@radix-ui/utils@0.0.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
+        "kopusha-frontend@0.4.0|react-dom@19.3.1",
+        "kopusha-frontend@0.4.0|react-remove-scroll@2.7.2",
+        "kopusha-frontend@0.4.0|react@19.3.1"
+      ]
+    },
+    {
+      "ref": "kopusha-frontend@0.4.0|@tanstack/react-query@5.108.9",
+      "dependsOn": [
+        "kopusha-frontend@0.4.0|@tanstack/query-core@5.108.9",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
@@ -3506,130 +3416,131 @@
       "ref": "kopusha-frontend@0.4.0|react@19.3.1"
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/primitive@1.2.0"
-    },
-    {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.5",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.7",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.0",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.2",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-dismissable-layer@1.2.1",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-dismissable-layer@1.2.5",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/primitive@1.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.5",
-        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.5",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-effect-event@0.0.5",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-effect-event@0.0.7",
+        "kopusha-frontend@0.4.0|@radix-ui/utils@0.0.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-focus-guards@1.2.0",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-focus-guards@1.2.2",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-focus-scope@1.3.1",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-focus-scope@1.3.5",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.5",
-        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.5",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.7",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-id@1.1.4",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-id@1.1.7",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-portal@1.2.0",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-portal@1.3.1",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-presence@1.1.11",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-presence@1.1.15",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.0",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.4",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.0",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.4",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.0",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-slot@1.5.4",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.5",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/utils@0.0.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-controllable-state@1.3.0",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-controllable-state@1.3.4",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/primitive@1.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-effect-event@0.0.5",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-effect-event@0.0.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@radix-ui/utils@0.0.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@types/react@19.3.0",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/utils@0.0.6",
+      "dependsOn": [
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
+        "kopusha-frontend@0.4.0|react-dom@19.3.1",
+        "kopusha-frontend@0.4.0|react@19.3.1"
+      ]
+    },
+    {
+      "ref": "kopusha-frontend@0.4.0|@types/react@19.3.4",
       "dependsOn": [
         "kopusha-frontend@0.4.0|csstype@3.2.3"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|aria-hidden@1.2.6",
-      "dependsOn": [
-        "kopusha-frontend@0.4.0|tslib@2.8.1"
-      ]
-    },
-    {
       "ref": "kopusha-frontend@0.4.0|react-remove-scroll@2.7.2",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-remove-scroll-bar@2.3.8",
         "kopusha-frontend@0.4.0|react-style-singleton@2.2.3",
         "kopusha-frontend@0.4.0|react@19.3.1",
@@ -3639,42 +3550,41 @@
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-popper@1.4.0",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-popper@1.5.1",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@floating-ui/react-dom@2.1.9",
-        "kopusha-frontend@0.4.0|@radix-ui/react-arrow@1.1.17",
-        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.5",
-        "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.0",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.5",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-rect@1.1.4",
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-size@1.1.5",
-        "kopusha-frontend@0.4.0|@radix-ui/rect@1.1.3",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@floating-ui/react-dom@2.1.10",
+        "kopusha-frontend@0.4.0|@radix-ui/react-arrow@1.1.21",
+        "kopusha-frontend@0.4.0|@radix-ui/react-compose-refs@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-context@1.3.2",
+        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.4",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.7",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-size@1.1.8",
+        "kopusha-frontend@0.4.0|@radix-ui/utils@0.0.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@tanstack/query-core@5.105.0"
+      "ref": "kopusha-frontend@0.4.0|@tanstack/query-core@5.108.9"
     },
     {
       "ref": "kopusha-frontend@0.4.0|scheduler@0.28.0"
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.5",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-callback-ref@1.1.7",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-effect-event@0.0.5",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-effect-event@0.0.7",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
@@ -3682,12 +3592,9 @@
       "ref": "kopusha-frontend@0.4.0|csstype@3.2.3"
     },
     {
-      "ref": "kopusha-frontend@0.4.0|tslib@2.8.1"
-    },
-    {
       "ref": "kopusha-frontend@0.4.0|react-remove-scroll-bar@2.3.8",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-style-singleton@2.2.3",
         "kopusha-frontend@0.4.0|react@19.3.1",
         "kopusha-frontend@0.4.0|tslib@2.8.1"
@@ -3696,16 +3603,19 @@
     {
       "ref": "kopusha-frontend@0.4.0|react-style-singleton@2.2.3",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|get-nonce@1.0.1",
         "kopusha-frontend@0.4.0|react@19.3.1",
         "kopusha-frontend@0.4.0|tslib@2.8.1"
       ]
     },
     {
+      "ref": "kopusha-frontend@0.4.0|tslib@2.8.1"
+    },
+    {
       "ref": "kopusha-frontend@0.4.0|use-callback-ref@1.3.3",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1",
         "kopusha-frontend@0.4.0|tslib@2.8.1"
       ]
@@ -3713,47 +3623,36 @@
     {
       "ref": "kopusha-frontend@0.4.0|use-sidecar@1.1.3",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|detect-node-es@1.1.0",
         "kopusha-frontend@0.4.0|react@19.3.1",
         "kopusha-frontend@0.4.0|tslib@2.8.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@floating-ui/react-dom@2.1.9",
+      "ref": "kopusha-frontend@0.4.0|@floating-ui/react-dom@2.1.10",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@floating-ui/dom@1.8.0",
+        "kopusha-frontend@0.4.0|@floating-ui/dom@1.8.1",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-arrow@1.1.17",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-arrow@1.1.21",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.0",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-primitive@2.2.4",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react-dom@19.3.1",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-rect@1.1.4",
+      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-size@1.1.8",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/rect@1.1.3",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
+        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.6",
+        "kopusha-frontend@0.4.0|@types/react@19.3.4",
         "kopusha-frontend@0.4.0|react@19.3.1"
       ]
-    },
-    {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/react-use-size@1.1.5",
-      "dependsOn": [
-        "kopusha-frontend@0.4.0|@radix-ui/react-use-layout-effect@1.1.4",
-        "kopusha-frontend@0.4.0|@types/react@19.3.0",
-        "kopusha-frontend@0.4.0|react@19.3.1"
-      ]
-    },
-    {
-      "ref": "kopusha-frontend@0.4.0|@radix-ui/rect@1.1.3"
     },
     {
       "ref": "kopusha-frontend@0.4.0|get-nonce@1.0.1"
@@ -3762,20 +3661,20 @@
       "ref": "kopusha-frontend@0.4.0|detect-node-es@1.1.0"
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@floating-ui/dom@1.8.0",
+      "ref": "kopusha-frontend@0.4.0|@floating-ui/dom@1.8.1",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@floating-ui/core@1.8.0",
-        "kopusha-frontend@0.4.0|@floating-ui/utils@0.2.12"
+        "kopusha-frontend@0.4.0|@floating-ui/core@1.8.1",
+        "kopusha-frontend@0.4.0|@floating-ui/utils@0.2.13"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@floating-ui/core@1.8.0",
+      "ref": "kopusha-frontend@0.4.0|@floating-ui/core@1.8.1",
       "dependsOn": [
-        "kopusha-frontend@0.4.0|@floating-ui/utils@0.2.12"
+        "kopusha-frontend@0.4.0|@floating-ui/utils@0.2.13"
       ]
     },
     {
-      "ref": "kopusha-frontend@0.4.0|@floating-ui/utils@0.2.12"
+      "ref": "kopusha-frontend@0.4.0|@floating-ui/utils@0.2.13"
     }
   ]
 }
